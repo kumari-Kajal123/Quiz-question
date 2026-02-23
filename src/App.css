@@ -1,0 +1,52 @@
+body{
+    background-color: rgb(194, 83, 177);
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+    margin: auto;
+}
+.container{
+    background-color: rgb(221, 226, 228);
+    border-radius: 15px;
+    padding: 15px;
+}
+.container h1 , h2{
+    font-size: 25px;
+    text-align: center;
+}
+.container ul li{
+    list-style: none;
+    font-size: 18px;
+    border: 1px dashed rgb(35, 12, 12);
+    margin: 15px 0px 0px 0px;
+    padding: 5px;
+    width: 80%;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+.container ul li:hover{
+    background-color: rgba(178, 75, 145, 0.229);
+}
+.container div{
+    margin-top: 15px;
+    text-align: center;
+    font-size: 18px;
+    
+}
+.container button{
+    height: 45px;
+    width: 50%;
+    margin: auto;
+    margin-left: 25%;
+    background-color: rgb(227, 80, 227);
+    border: none;
+    border-radius: 10px;
+}
+.correct{
+    background-color: rgb(117, 237, 165);
+}
+.wrong{
+    background-color: red;
+}
